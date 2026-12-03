@@ -1,3 +1,0 @@
-// Copia como js/apps/mi-app.js  (el id debe ser igual al nombre de la imagen: images/apps/mi-app.png)
-Catalog.add('apps',{id:'mi-app',name:'Mi App',version:'1.0',size:'30 MB',tags:['tag1','tag2'],featured:false,
- short:'Frase corta.',description:'Descripción larga.',info:'Compatibilidad / notas.',download:'https://enlace-de-descarga'});
