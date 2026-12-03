@@ -1,0 +1,7 @@
+FONDOS PARA PC / TV
+
+Pon aqui las imagenes horizontales (jpg, png, webp).
+El nombre del archivo es el nombre del fondo: galaxia-roja.jpg -> "Galaxia roja".
+Luego ejecuta:  node tools/build.js
+
+Puedes borrar este archivo.

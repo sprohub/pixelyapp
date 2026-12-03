@@ -1,0 +1,7 @@
+MINIATURAS MOVIL
+
+No pongas nada a mano aqui.
+Se generan solas con "node tools/build.js" si tienes sharp instalado (npm i sharp).
+Sirven para que los fondos carguen rapido.
+
+Puedes borrar este archivo.

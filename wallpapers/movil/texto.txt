@@ -1,0 +1,7 @@
+FONDOS PARA MOVIL
+
+Pon aqui las imagenes verticales (jpg, png, webp).
+El nombre del archivo es el nombre del fondo: noche-roja.jpg -> "Noche roja".
+Luego ejecuta:  node tools/build.js
+
+Puedes borrar este archivo.
